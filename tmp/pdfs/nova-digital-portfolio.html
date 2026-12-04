@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Nova Digital - Portfolio Case Study</title>
+<style>
+@page { size: A4; margin: 0; }
+* { box-sizing: border-box; }
+html, body { margin: 0; padding: 0; font-family: Arial, Helvetica, sans-serif; color: #17223b; background: #e9edf4; }
+.page { width: 210mm; height: 297mm; position: relative; overflow: hidden; padding: 19mm 19mm 17mm; background: #f8f9fc; page-break-after: always; }
+.page:last-child { page-break-after: auto; }
+.topline { display: flex; justify-content: space-between; align-items: center; color: #66728a; font-size: 9pt; letter-spacing: 1.5px; text-transform: uppercase; }
+.brand { color: #18223b; font-size: 11pt; font-weight: 700; letter-spacing: .6px; }
+.brand b { color: #6d5ce8; }
+.eyebrow { margin-top: 25mm; color: #6d5ce8; font-size: 10pt; letter-spacing: 2px; font-weight: 700; text-transform: uppercase; }
+h1 { max-width: 160mm; margin: 7mm 0 5mm; font-size: 39pt; line-height: 1.08; letter-spacing: -1.4px; color: #17223b; }
+.subtitle { max-width: 145mm; font-size: 16pt; line-height: 1.5; color: #596780; }
+.hero { margin-top: 17mm; height: 82mm; border-radius: 8mm; background: #1c2340; color: white; padding: 11mm; position: relative; overflow: hidden; }
+.hero:after { content: ''; position: absolute; width: 80mm; height: 80mm; border-radius: 50%; background: #6d5ce8; opacity: .23; right: -19mm; top: -25mm; }
+.hero-label { position: relative; z-index: 1; color: #b9b4ff; text-transform: uppercase; letter-spacing: 1.8px; font-size: 8pt; }
+.hero-title { position: relative; z-index: 1; width: 95mm; margin-top: 8mm; font-size: 24pt; line-height: 1.2; font-weight: 700; }
+.hero-note { position: absolute; z-index: 1; left: 11mm; bottom: 10mm; color: #c7cde0; font-size: 10pt; }
+.hero-card { position: absolute; right: 12mm; bottom: 10mm; width: 58mm; height: 43mm; border-radius: 4mm; background: #f8f9fc; padding: 5mm; color: #17223b; box-shadow: 0 8px 30px #11172d66; }
+.hero-card .line { height: 4px; background: #dfe3ed; border-radius: 4px; margin: 5px 0; }
+.hero-card .line.purple { width: 60%; background: #7969ed; }
+.hero-card .mini { margin-top: 9px; display: flex; gap: 5px; }
+.hero-card .mini i { display: block; flex: 1; height: 17px; border-radius: 4px; background: #ecebff; }
+.facts { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 8mm; margin-top: 13mm; padding-top: 7mm; border-top: 1px solid #dce1eb; }
+.fact-label { color: #7a8599; font-size: 8pt; letter-spacing: 1px; text-transform: uppercase; }
+.fact-value { margin-top: 2mm; font-size: 10pt; font-weight: 700; color: #26324b; }
+.notice { position: absolute; bottom: 19mm; left: 19mm; right: 19mm; color: #7a8599; font-size: 8.5pt; border-left: 2px solid #a9a0ff; padding-left: 4mm; }
+.footer { position: absolute; bottom: 9mm; left: 19mm; right: 19mm; display: flex; justify-content: space-between; color: #8993a5; font-size: 8pt; }
+.p2head { margin-top: 13mm; font-size: 26pt; line-height: 1.15; letter-spacing: -.5px; }
+.intro { max-width: 160mm; color: #596780; font-size: 11pt; line-height: 1.65; margin: 4mm 0 9mm; }
+.grid { display: grid; grid-template-columns: 1fr 1fr; gap: 5mm; }
+.card { padding: 6mm; border: 1px solid #e0e4ed; border-radius: 4mm; background: white; }
+.card h3 { margin: 0 0 3mm; color: #6d5ce8; font-size: 9pt; letter-spacing: 1px; text-transform: uppercase; }
+.card p { margin: 0; color: #4f5d76; font-size: 9.5pt; line-height: 1.55; }
+.section-title { margin: 9mm 0 4mm; color: #17223b; font-size: 14pt; }
+.flow { display: flex; align-items: stretch; gap: 3mm; }
+.step { flex: 1; padding: 4mm 3mm; border-radius: 3mm; background: #eeedff; color: #352e74; font-size: 8.5pt; line-height: 1.4; }
+.step b { display: block; margin-bottom: 2mm; color: #6d5ce8; font-size: 8pt; text-transform: uppercase; letter-spacing: .7px; }
+.stack { display: grid; grid-template-columns: 1fr 1fr; gap: 3mm 8mm; }
+.stack-item { border-bottom: 1px solid #e0e4ed; padding: 3mm 0; font-size: 9pt; color: #596780; }
+.stack-item b { display: block; color: #26324b; margin-bottom: 1mm; }
+.closing { margin-top: 8mm; padding: 5mm 6mm; background: #1c2340; color: white; border-radius: 4mm; font-size: 9pt; line-height: 1.5; }
+.closing b { color: #c4bdff; }
+@media screen { .page { margin: 12px auto; box-shadow: 0 4px 24px #17223b22; } }
+</style>
+</head>
+<body>
+<section class="page">
+  <div class="topline"><div class="brand">NOVA <b>DIGITAL</b></div><div>Selected project / 01</div></div>
+  <div class="eyebrow">Full-stack web application</div>
+  <h1>Business Website<br>&amp; Lead Management</h1>
+  <div class="subtitle">A polished agency website connected to a secure workspace for managing incoming client inquiries.</div>
+  <div class="hero">
+    <div class="hero-label">Digital presence, connected to operations</div>
+    <div class="hero-title">From first visit<br>to qualified lead.</div>
+    <div class="hero-note">Responsive website + protected admin dashboard</div>
+    <div class="hero-card"><div style="font-size:8pt;font-weight:bold;margin-bottom:7px">New inquiry</div><div class="line purple"></div><div class="line"></div><div class="line" style="width:78%"></div><div class="mini"><i></i><i></i><i></i></div></div>
+  </div>
+  <div class="facts">
+    <div><div class="fact-label">Project type</div><div class="fact-value">Portfolio concept</div></div>
+    <div><div class="fact-label">Delivery</div><div class="fact-value">Web app / Full stack</div></div>
+    <div><div class="fact-label">Core stack</div><div class="fact-value">Angular + Spring Boot</div></div>
+  </div>
+  <div class="notice">Independent demonstration project created to showcase full-stack development capabilities. No client results or performance metrics are claimed.</div>
+  <div class="footer"><span>CASE STUDY / NOVA DIGITAL</span><span>01</span></div>
+</section>
+<section class="page">
+  <div class="topline"><div class="brand">NOVA <b>DIGITAL</b></div><div>Project overview</div></div>
+  <h2 class="p2head">A clear path from<br>discovery to follow-up.</h2>
+  <p class="intro">Nova Digital is a fictional digital agency concept. The project brings its public-facing website and inquiry workflow into one cohesive application, making it easy for prospective clients to learn about services and for an administrator to follow up on leads.</p>
+  <div class="grid">
+    <div class="card"><h3>The challenge</h3><p>Create a credible agency presence and capture useful project inquiries, while giving the team a private place to review and manage each request.</p></div>
+    <div class="card"><h3>The solution</h3><p>Build a responsive multi-page website, validate contact submissions through a REST API, and provide a protected dashboard with search, filters and status updates.</p></div>
+  </div>
+  <h3 class="section-title">The visitor and admin journey</h3>
+  <div class="flow">
+    <div class="step"><b>01 / Discover</b>Explore the agency, services and selected work.</div>
+    <div class="step"><b>02 / Inquire</b>Submit a validated project request through the contact form.</div>
+    <div class="step"><b>03 / Review</b>Admin signs in and finds the lead in the dashboard.</div>
+    <div class="step"><b>04 / Follow up</b>Move it through NEW, CONTACTED, IN_PROGRESS and CLOSED.</div>
+  </div>
+  <h3 class="section-title">What the application includes</h3>
+  <div class="grid">
+    <div class="card"><h3>Public experience</h3><p>Home, Services, Work, project detail, About and Contact pages with responsive navigation and a validated inquiry form.</p></div>
+    <div class="card"><h3>Admin workspace</h3><p>JWT-authenticated access, lead summary, paginated search and filtering, detail review, status changes and deletion.</p></div>
+  </div>
+  <h3 class="section-title">Technology and implementation</h3>
+  <div class="stack">
+    <div class="stack-item"><b>Frontend</b>Angular 19, TypeScript, responsive UI</div>
+    <div class="stack-item"><b>Backend</b>Java 17, Spring Boot 3, REST API</div>
+    <div class="stack-item"><b>Security</b>Spring Security, stateless JWT authentication</div>
+    <div class="stack-item"><b>Data</b>Spring Data JPA, H2 for local demo, MySQL supported</div>
+  </div>
+  <div class="closing"><b>Portfolio scope:</b> End-to-end implementation of a public agency website and lead-management workflow. The local demo uses an in-memory database; persistent deployment requires a configured database and production credentials.</div>
+  <div class="footer"><span>CASE STUDY / NOVA DIGITAL</span><span>02</span></div>
+</section>
+</body>
+</html>
